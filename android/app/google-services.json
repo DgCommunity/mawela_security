@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "119195188665",
+    "project_id": "malwelas2-c7580",
+    "storage_bucket": "malwelas2-c7580.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:119195188665:android:93c84f71e29ce826bb8a68",
+        "android_client_info": {
+          "package_name": "com.example.mawela_security"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrEj142Jv0EaUBV2Cczs7VXspYMABddpo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
