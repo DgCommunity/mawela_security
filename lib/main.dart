@@ -25,10 +25,7 @@ import 'auth/killswitch_page.dart';
 final navigatorKey = GlobalKey<NavigatorState>();
 
 void main() async {
-  //test@gmail.com
-  //tester123
-  //shorebird patch --platforms=android --release-version=2.2.0+1
-  //shorebird release android --artifact apk
+  //shorebird patch --platforms=android --release-version=1.0.0+1
   WidgetsFlutterBinding.ensureInitialized();
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
 

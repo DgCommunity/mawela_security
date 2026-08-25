@@ -50,20 +50,18 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyBrEj142Jv0EaUBV2Cczs7VXspYMABddpo',
-    appId: '1:119195188665:android:93c84f71e29ce826bb8a68',
-    messagingSenderId: '119195188665',
-    projectId: 'malwelas2-c7580',
-    storageBucket: 'malwelas2-c7580.firebasestorage.app',
+    apiKey: 'AIzaSyBlHhv5wKXOHv05T34VA4QcUeEaXRIbJtg',
+    appId: '1:858838505715:android:328db9ce48b368fadeff86',
+    messagingSenderId: '858838505715',
+    projectId: 'mawela-incidents',
+    storageBucket: 'mawela-incidents.firebasestorage.app',
   );
-
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyBgSHFtZNJsr27mLZNdRgynIQLyhMH8Jpk',
-    appId: '1:119195188665:ios:6ffa36f7d73a1225bb8a68',
-    messagingSenderId: '119195188665',
-    projectId: 'malwelas2-c7580',
-    storageBucket: 'malwelas2-c7580.firebasestorage.app',
+    apiKey: 'AIzaSyA-Nu7wCVCieVf83aLD7mNYF14BvndRlBg',
+    appId: '1:858838505715:ios:6ebf32a151ccac0bdeff86',
+    messagingSenderId: '858838505715',
+    projectId: 'mawela-incidents',
+    storageBucket: 'mawela-incidents.firebasestorage.app',
     iosBundleId: 'com.example.mawelaSecurity',
   );
-
 }
